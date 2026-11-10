@@ -1,7 +1,7 @@
 # Bayesian reconstruction of pn-junction doping profiles
 
 Python code for the paper
-**"Adjoint-Based Bayesian Uncertainty Quantification for PDE-Constrained Inverse Problems with Application to Semiconductor Imaging"**.
+**"Adjoint-Based Bayesian Inversion for PN-Junction Doping Profiles"**.
 
 The code reconstructs approximately piecewise-constant pn-junction doping profiles from boundary flux measurements. It contains a nonlinear Poisson-Boltzmann forward model solved with FEniCS and adjoint gradients from dolfin-adjoint, a Whittle-Matérn KL prior with a sigmoid pushforward, MAP estimation, and NUTS (Pyro) and pCN posterior sampling.
 

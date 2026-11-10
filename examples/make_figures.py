@@ -8,7 +8,7 @@ File names start with ex<example>.
 - ex<e>_true.png, ex<e>_mean_pcn.png, ex<e>_mean_nuts.png, ex<e>_map.png: one color scale (c_p, c_n);
   true interface solid black, inferred interface (c = 0 of the field shown) dashed red.
 - ex<e>_std_pcn.png, ex<e>_std_nuts.png: posterior std on one color scale, with both interfaces.
-- ex<e>_traces.png: the four chains of each sampler for the junction depth and the KL coefficients
+- ex<e>_traces.png: the four chains of each sampler for the interface height(junction depth) and the KL coefficients
   with the smallest ESS, against the PDE solves of each chain after warm-up (forward + adjoint), over
   an equal-cost window: the PDE solves of the longest NUTS chain. pCN is shown at the same density
   per PDE solve as NUTS (every n-th draw, n = mean NUTS solves per draw; display only). NUTS divergent
@@ -42,7 +42,7 @@ def _ordinal(n):
 
 
 def _label(q):
-    return r"junction depth $d$" if q == "depth" else rf"$z_{{{int(q[2:-1]) + 1}}}$"
+    return r"interface height $d$" if q == "depth" else rf"$z_{{{int(q[2:-1]) + 1}}}$"
 
 
 def load_stage(run, method, data_sha):
